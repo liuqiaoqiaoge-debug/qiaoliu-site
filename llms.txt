@@ -1,0 +1,7 @@
+# qiaoliu.loc.cc — Qiao Liu 个人数字工坊
+
+> 纯静态个人主页与本地工具实验站。
+
+## 核心栏目
+- 首页: https://qiaoliu.loc.cc/
+- Sitemap: https://qiaoliu.loc.cc/sitemap.xml
